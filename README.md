@@ -30,3 +30,5 @@ Looking for applied ML/AI, computer vision, NLP, or AI engineering roles.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-igor--nazarenko--data--scientist-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/igor-nazarenko-data-scientist)
 [![Email](https://img.shields.io/badge/Email-igor434%40gmail.com-EA4335?style=flat&logo=gmail)](mailto:igor434@gmail.com)
+
+
