@@ -1,16 +1,16 @@
 ### Hi, I'm Igor Nazarenko
 
-**Applied ML & AI Engineer** | M.Sc. Machine Learning & Data Science @ Reichman University
+**ML & AI Engineer** | M.Sc. Machine Learning & Data Science @ Reichman University
 
-Currently building production AI systems at **Orca AI** (computer vision for maritime) and completing my M.Sc. thesis on compositional generalization in transformer models.
+Hands-on experience in computer vision, NLP, reinforcement learning, and LLM-based agent systems. Built production CV pipelines at Orca AI and published M.Sc. thesis research on compositional generalization failures in transformer models.
 
-Former F-16 pilot and deputy squadron commander in the Israeli Air Force (13 years), bringing operational discipline to AI engineering.
+Looking for applied ML/AI, computer vision, NLP, or AI engineering roles.
 
 ---
 
-#### What I Work With
+#### Tech Stack
 
-`Python` `PyTorch` `HuggingFace` `FastAPI` `React` `TypeScript` `PostgreSQL` `Docker` `AWS`
+`Python` `PyTorch` `HuggingFace` `OpenCV` `FastAPI` `React` `TypeScript` `PostgreSQL` `Docker` `AWS`
 
 `Computer Vision` `NLP` `Reinforcement Learning` `LLM Agents` `Multi-Agent Systems`
 
@@ -27,8 +27,6 @@ Former F-16 pilot and deputy squadron commander in the Israeli Air Force (13 yea
 | [Local AI Chat Agent](https://github.com/igornazarenko434/local-ai-chat-agent) | LLM Engineering | FastAPI + Ollama chat system, multi-model support, 89% test coverage |
 
 ---
-
-#### Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-igor--nazarenko--data--scientist-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/igor-nazarenko-data-scientist)
 [![Email](https://img.shields.io/badge/Email-igor434%40gmail.com-EA4335?style=flat&logo=gmail)](mailto:igor434@gmail.com)
